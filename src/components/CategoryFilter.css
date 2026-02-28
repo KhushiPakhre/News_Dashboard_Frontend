@@ -1,0 +1,20 @@
+.Category-Filter {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.tab-btn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #7c3aed;
+  color: white;
+  transition: 0.3s;
+}
+
+.tab-btn:hover {
+  background: #5b21b6;
+}

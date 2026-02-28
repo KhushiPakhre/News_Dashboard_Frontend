@@ -1,0 +1,118 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 32px;
+  background: linear-gradient(90deg, #b39ddb 0%, #7c5e99 100%);
+  z-index: 1000;
+  /* border-radius: 0 0 18px 18px; */
+  box-shadow: 0 2px 16px rgba(128,0,128,0.08);
+  min-height: 60px;
+}
+
+.dark-mode .navbar {
+  background: rgb(54, 13, 65);
+  margin-right: 5rem;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 36px;
+  margin-right: 10px;
+}
+
+.brand-name {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #6a0dad;
+  letter-spacing: 1px;
+}
+
+.dark-mode .brand-name {
+  color: #fff;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 48px;
+  margin: 0 32px 0 0;
+  padding: 0;
+  align-items: center;
+}
+
+.navbar-links a {
+  color: #4b306a;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #ff9800;
+}
+
+.dark-mode .navbar-links a {
+  color: #fff;
+}
+
+.tabs {
+  border-bottom: none;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  margin-left: 0;
+  margin-right: 5rem;
+}
+
+.mode {
+  margin-left: -32px;
+  padding: 8px 32px 8px 38px;
+  border-radius: 30px;
+  font-size: 1rem;
+  background: linear-gradient(90deg, #7c5e99 0%, #b39ddb 100%);
+  color: #fff;
+  border: none;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(124, 94, 153, 0.13);
+  position: relative;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mode::before {
+  content: '\1F319'; /* moon emoji */
+  font-size: 1.2rem;
+  margin-right: 0.5rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.mode.light::before {
+  content: '\2600'; /* sun emoji */
+}
+
+.mode:hover {
+  background: linear-gradient(90deg, #5e478a 0%, #b39ddb 100%);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(124, 94, 153, 0.18);
+}
+
+.dark-mode .mode {
+  background: linear-gradient(90deg, #fff 0%, #b39ddb 100%);
+  color: #6a0dad;
+}
